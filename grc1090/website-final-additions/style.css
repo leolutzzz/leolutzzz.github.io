@@ -154,7 +154,7 @@ p.slogan {
     font-family: Georgia, serif;
     font-style: italic;
     font-weight: bold;
-    margin: 2em 0 4em;
+    margin: 2em 0 1em;
     color: #6f1717;
 }
 
@@ -170,7 +170,55 @@ address {
     border-left: 0.35em solid #f7c948;
 }
 
-footer {
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    margin: 0 0 2em;
+}
+
+.card {
+    display: flex;
+    flex: 1 1 16em;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #fff8e7;
+    border: 0.25em solid #f7c948;
+    box-shadow: 0.25em 0.25em 0 #6f1717;
+}
+
+.cardphoto img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.cardarticle {
+    flex-grow: 1;
+    padding: 1em;
+}
+
+.cardh3 {
+    color: #a52323;
+    margin-bottom: 0.5em;
+}
+
+.cardfooter {
+    padding: 0.75em 1em;
+    background-color: #a52323;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
+
+.home-container main > address {
+    display: inline-block;
+    padding: 1em;
+    background-color: #fff8e7;
+    border-left: 0.35em solid #f7c948;
+}
+
+div.container > footer,
+div.home-container > footer {
     position: absolute;
     bottom: 0;
     width: 100%;
@@ -181,7 +229,8 @@ footer {
     color: #ffffff;
 }
 
-footer p {
+div.container > footer p,
+div.home-container > footer p {
     margin: 0;
 }
 
